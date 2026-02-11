@@ -1,0 +1,81 @@
+🎉 ¡CONFIGURACIÓN COMPLETADA!
+=============================
+
+Tu formulario de contacto ya está configurado con FormSubmit y enviará emails a:
+📧 asesoramiento.ruiz@gmail.com
+
+IMPORTANTE - PRIMER ENVÍO
+--------------------------
+⚠️ La PRIMERA VEZ que alguien envíe el formulario:
+
+1. FormSubmit te enviará un email de CONFIRMACIÓN
+2. Debes hacer clic en el enlace de ese email para ACTIVAR el servicio
+3. Una vez activado, todos los mensajes futuros llegarán automáticamente
+
+CÓMO FUNCIONA
+-------------
+✅ Alguien rellena el formulario en tu web
+✅ FormSubmit recibe los datos
+✅ Te envía un email a asesoramiento.ruiz@gmail.com
+✅ El visitante ve la página "gracias.html"
+✅ También le llega una copia del mensaje a su email
+
+PRUEBA LOCAL
+------------
+Para probar en local, simplemente:
+1. Abre index.html en tu navegador
+2. Ve a la sección "Contacto"
+3. Rellena y envía el formulario
+4. Espera el email de confirmación de FormSubmit
+5. Activa el servicio haciendo clic en el enlace
+
+CUANDO SUBAS LA WEB A INTERNET
+-------------------------------
+Cuando tengas tu dominio (ejemplo: www.tudominio.com), debes cambiar en index.html:
+
+Busca esta línea (aproximadamente línea 313):
+<input type="hidden" name="_next" value="file:///C:/Users/usuario/WebNutri/gracias.html">
+
+Cámbiala por:
+<input type="hidden" name="_next" value="https://www.tudominio.com/gracias.html">
+
+CARACTERÍSTICAS DEL FORMULARIO
+-------------------------------
+✓ Protección anti-spam incluida
+✓ Plantilla de email en formato tabla (más legible)
+✓ Campo honeypot para detectar bots
+✓ El usuario recibe copia de su mensaje
+✓ Página de agradecimiento profesional
+✓ Sin captchas molestos
+
+PERSONALIZACIÓN
+---------------
+Puedes editar en index.html:
+
+- "_subject": El asunto del email que recibes
+- "_next": La URL de redirección después de enviar
+- "_template": El formato del email (table, box, etc.)
+
+SOLUCIÓN DE PROBLEMAS
+---------------------
+❌ No llega el email de confirmación
+   → Revisa la carpeta de spam
+   → Verifica que el email esté bien escrito
+
+❌ El formulario no se envía
+   → Asegúrate de tener conexión a internet
+   → Verifica que todos los campos requeridos estén completos
+
+❌ Recibo emails en inglés
+   → Es normal, FormSubmit usa plantillas en inglés por defecto
+   → Los datos del formulario llegarán correctamente
+
+LÍMITES GRATUITOS
+-----------------
+FormSubmit gratis permite:
+✓ Envíos ilimitados
+✓ Sin publicidad
+✓ Sin registro de cuenta
+✓ Sin configuración compleja
+
+¡Todo listo para recibir mensajes! 🚀
