@@ -326,6 +326,14 @@ section {
     height: 150px;
 }
 
+.logo-image {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg);
+    object-fit: contain;
+}
+
 .content-text h3 {
     font-family: 'Playfair Display', serif;
     font-size: 1.8rem;
