@@ -347,6 +347,47 @@ section {
     line-height: 1.8;
 }
 
+.content-text h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.formacion-list {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.formacion-list li {
+    background: var(--white);
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    border-left: 4px solid var(--secondary-color);
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.formacion-list li:hover {
+    transform: translateX(5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.formacion-list strong {
+    color: var(--primary-color);
+    font-size: 1.05rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.formacion-list li br + text() {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
 .credentials {
     margin-top: 2rem;
 }
